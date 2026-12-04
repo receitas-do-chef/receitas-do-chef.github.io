@@ -1,0 +1,7 @@
+User-agent: *
+Disallow: /a/
+Disallow: /x/
+Disallow: /p/
+Disallow: /demo/
+Disallow: /obrigado/
+Disallow: /fotos-receitas/
